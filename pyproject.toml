@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_mcp-optionsflow"
+version = "1.0.0"
+description = "MCP server providing advanced options analysis through Yahoo Finance"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "mcp",
+    "yfinance",
+    "pandas",
+    "numpy",
+    "scipy"
+]
+authors = [
+    {name = "Todd Wolven"}
+]
+license = {text = "MIT"}
+keywords = ["mcp", "options", "finance", "analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+mcp-optionsflow = "optionsflow:main"
+
+[project.urls]
+Homepage = "https://github.com/twolven/mcp-optionsflow"
+Repository = "https://github.com/twolven/mcp-optionsflow"
